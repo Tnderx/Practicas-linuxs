@@ -1,3 +1,5 @@
+## Flujo de trabajo
+Primero avanzo con mis prácticas y scripts en Termux, y al final de la sesión actualizo este `README.md` para publicar todo lo que logré ese día.
 # Practicas-linuxs
 
 Repositorio donde registro mis prácticas de Linux, Python y Git desde el teléfono mientras construyo mi portafolio.
